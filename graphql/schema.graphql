@@ -1,0 +1,6 @@
+type Recommendation { book_id: String title: String score: Float reasons: [String] attribution_url: String }
+type Book { id: String title: String author: String formats: [String] price_usd: Float has_audiobook: Boolean }
+type Query {
+  recommendations(theme: String!, tone: [String!]!, source: String): [Recommendation]
+  book(id: String!): Book
+}
