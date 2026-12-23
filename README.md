@@ -1,9 +1,12 @@
 # AI Book Discovery MVP
 
-A small, runnable proof of concept for **AI-assisted book discovery** at a trade
-publisher like Macmillan, built while studying the discovery problem: readers
+A small, runnable proof of concept for **AI-assisted book discovery** at a large
+trade book publisher, built while studying the discovery problem: readers
 increasingly ask an AI assistant what to read next, and either a book is
 mentioned in that answer or it does not exist.
+
+> **Article series:** 6-part technical write-up on [narditech.com](https://narditech.com/articles/#ai-book-discovery).
+> Start with [Part 1: the discovery bottleneck](https://narditech.com/articles/ai-book-discovery-1-discovery-bottleneck/).
 
 > Honest framing: synthetic catalog, demo data only, no real publisher data.
 > Embeddings are simulated with TF-IDF/cosine so it runs anywhere; in
@@ -121,3 +124,7 @@ of individuals -- privacy by design, not by policy page.
 - `graphql/schema.graphql`, `app/graphql_api.py` -- executable GraphQL demo
 - `web/app/page.tsx`, `services/nest/` -- illustrative Next.js / NestJS snippets
 - `demo.py` -- the one-command mechanism, end to end
+
+---
+
+[narditech.com](https://narditech.com)
